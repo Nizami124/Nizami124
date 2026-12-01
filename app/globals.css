@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-brand: var(--font-brand);
+  --color-brand: #0095f6;
+  --color-brand-hover: #1877f2;
+}
